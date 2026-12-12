@@ -194,3 +194,8 @@ final_papers/
 # HF
 cache/
 huggingface/
+
+# local run files
+experiments*/
+*.json.before_*
+keys.sh

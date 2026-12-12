@@ -1,0 +1,8 @@
+# extra packages for the organoid version
+anndata
+scanpy
+h5py
+scipy
+pandas
+psutil
+requests

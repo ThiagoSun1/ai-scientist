@@ -9,17 +9,17 @@ left=$(squeue -h -u "$USER" -o "%L" 2>/dev/null | head -1)
 say "time left on allocation: ${left:-unknown}  (the full run needs ~9-10 h)"
 
 say "1/7 models"
-ollama list | grep -q "^ais-coder" || die "ais-coder tag missing (run: python set_models.py --apply)"
-ollama list | grep -q "^ais-general" || die "ais-general tag missing (run: bash switch_to_qwen4.sh)"
-ollama list | grep -q "^ais-review" || die "ais-review tag missing (run: bash switch_to_qwen4.sh)"
-echo "ais-coder (qwen3-coder-next) and ais-general (qwen3.8:27b) present"
+ollama list | grep -q "^ais-coder" || die "ais-coder tag missing (run: bash setup_models.sh)"
+ollama list | grep -q "^ais-general" || die "ais-general tag missing (run: bash setup_models.sh)"
+ollama list | grep -q "^ais-review" || die "ais-review tag missing (run: bash setup_models.sh)"
+echo "model tags ais-coder, ais-general, ais-review present"
 
 say "2/7 anndata + scanpy"
 python -c "import anndata, scanpy" 2>/dev/null || pip install anndata scanpy || die "pip install failed"
 python -c "import anndata, scanpy; print('ok')" || die "anndata/scanpy not importable"
 
 say "3/7 single-cell data present?"
-python - <<'PY' || die "single-cell data is missing: run extract_heoca_liver.py --apply and extract_hlica_liver.py first"
+python - <<'PY' || die "single-cell data is missing: prepare the data with the scripts in data_prep/ first"
 import json, os, sys
 m = json.load(open("/path/to/work/organoid_data/SC_MANIFEST.json"))["scrna"]
 names = {e["name"] for e in m if os.path.exists(e["path"])}

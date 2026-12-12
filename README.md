@@ -1,12 +1,17 @@
 # AI Scientist
 
-Two source snapshots derived from Sakana AI's [AI-Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2), imported on December 12, 2026.
+Two research pipelines derived from Sakana AI's [AI Scientist-v2](https://github.com/SakanaAI/AI-Scientist-v2).
 
-| Project | Snapshot | Focus |
+| Project | Focus | Getting started |
 | --- | --- | --- |
-| [AI Computer Scientist](ai-computer-scientist/README_COMPUTER_SCIENTIST.md) | Original | Machine-learning experiments with local Ollama models |
-| [AI Organoid Scientist](ai-organoid-scientist/README_ORGANOID_SCIENTIST.md) | Current | Computational analysis of organoid expression datasets, literature search, and experiment review |
+| AI Computer Scientist | Machine-learning experiments using local Ollama models | [Run a bundled example](ai-computer-scientist/README.md#run-a-bundled-example) |
+| AI Organoid Scientist | Computational analysis of organoid expression datasets with a stage-by-stage review workflow | [Run on a configured Linux node](ai-organoid-scientist/README.md#run-on-a-configured-linux-node) |
 
-Work from the selected project directory. Both projects use the Python package name `ai_scientist`, so use a separate Python environment for each. Each directory contains its own dependency list, configuration, upstream README, license, and modification notes. The supplied cluster paths are placeholders. Configure paths, data, and model access for your environment before running experiments.
+```bash
+git clone https://github.com/ThiagoSun1/ai-scientist.git
+cd ai-scientist
+```
 
-The project notes describe the lineage and modifications in each snapshot. The upstream [license](ai-computer-scientist/LICENSE) and notices are retained in both project directories.
+Run commands from the selected project folder. Each project provides its own `ai_scientist` Python package, so use a separate virtual environment for each. The project guides cover dependencies, model setup, data, and launch commands.
+
+Both projects are research prototypes. Check generated analyses and manuscripts against the run logs. See the [Computer Scientist license](ai-computer-scientist/LICENSE) and [Organoid Scientist license](ai-organoid-scientist/LICENSE) for attribution and usage terms.
