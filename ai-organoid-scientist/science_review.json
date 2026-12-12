@@ -1,0 +1,16 @@
+{
+ "enabled": true,
+ "model": "ollama/ais-review",
+ "temp": 0.3,
+ "max_extra_attempts": 3,
+ "stages": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "extra_checklist": [
+  "The MANDATORY ANALYSIS REQUIREMENTS at the end of the research task are met, as far as is reasonable for this stage.",
+  "Organ-level claims are not confounded by study: matched cell classes are compared, the number of supporting studies is shown, and whole studies are held out."
+ ]
+}

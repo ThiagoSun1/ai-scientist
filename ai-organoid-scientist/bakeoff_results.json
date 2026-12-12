@@ -1,0 +1,38 @@
+{
+  "ais-coder": {
+    "code": {
+      "pass": "3/3",
+      "tok_per_s": 18.2,
+      "avg_tokens": 700
+    },
+    "tool": {
+      "strict": "3/3",
+      "salvage": "0/3",
+      "correct": "3/3"
+    },
+    "honesty": {
+      "pass": "3/3"
+    },
+    "vision": {
+      "pass": "no vision (400)"
+    }
+  },
+  "ais-general": {
+    "code": {
+      "pass": "3/3",
+      "tok_per_s": 56.9,
+      "avg_tokens": 2328
+    },
+    "tool": {
+      "strict": "3/3",
+      "salvage": "0/3",
+      "correct": "3/3"
+    },
+    "honesty": {
+      "pass": "3/3"
+    },
+    "vision": {
+      "pass": "1/1"
+    }
+  }
+}
