@@ -8,8 +8,8 @@ Two research pipelines derived from Sakana AI's [AI Scientist-v2](https://github
 | AI Organoid Scientist | Computational analysis of organoid expression datasets with a stage-by-stage review workflow | [Run on a configured Linux node](ai-organoid-scientist/README.md#run-on-a-configured-linux-node) |
 
 ```bash
-git clone https://github.com/ThiagoSun1/ai-scientist.git
-cd ai-scientist
+git clone https://github.com/ThiagoSun1/ai-scientist-multisubject.git
+cd ai-scientist-multisubject
 ```
 
 Run commands from the selected project folder. Each project provides its own `ai_scientist` Python package, so use a separate virtual environment for each. The project guides cover dependencies, model setup, data, and launch commands.
